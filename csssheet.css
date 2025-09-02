@@ -1,0 +1,30 @@
+.top{
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+
+hr{
+    height: 7px;
+    background-color: rgb(168, 163, 163);
+}
+
+.allsectionheader{
+    background-color: gainsboro;
+}
+
+h4{
+    display: inline;
+}
+
+#tbheading{
+    text-align: left;
+}
+
+ body {
+    background-color: rgb(176, 173, 173); 
+}
+.content {
+    background-color: white;
+    margin: 10px 5px 5px 5px ; 
+}
